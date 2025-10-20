@@ -15,7 +15,7 @@ export async function handler(event) {
     }
 
     // Activar workflow una sola vez pasando todas las líneas
-    const privateRepo = "Avalonia-talher/repo_priv_talher";
+    const privateRepo = "talher-revision/repo_priv_talher";
     const workflowId = "Talher_WFW.yml";
     const workflowUrl = `https://api.github.com/repos/${privateRepo}/actions/workflows/${workflowId}/dispatches`;
 
